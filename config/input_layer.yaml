@@ -1,0 +1,7 @@
+# Input Layer Configuration - Disabled
+
+# Enrichment has been disabled
+# The agent now operates without external knowledge enrichment
+
+enrichment:
+  enabled: false

@@ -1,0 +1,35 @@
+# System Configuration - Trio v2.0
+
+system:
+  name: "Trio"
+  version: "2.0"
+  mode: "production"  # production | development | debug
+  
+performance:
+  max_latency_ms: 5000
+  timeout_ms: 10000
+  max_concurrent_requests: 100
+  
+features:
+  enrichment_enabled: true
+  learning_enabled: true
+  debug_mode: false
+  parent_profiles_enabled: true
+  
+logging:
+  level: "INFO"  # DEBUG | INFO | WARN | ERROR
+  format: "json"
+  rotation: "daily"
+  max_size_mb: 100
+  retention_days: 90
+  
+directories:
+  logs: "./logs"
+  memory: "./memory"
+  data: "./data"
+  config: "./config"
+  
+health_check:
+  interval_seconds: 60
+  timeout_seconds: 5
+  enabled: true
